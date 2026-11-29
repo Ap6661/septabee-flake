@@ -1,8 +1,10 @@
 {
-  latest = "B_T32";
-  latest_offline = "B_T32_offline";
+  latest = "B_T33";
+  latest_offline = "B_T33_offline";
 
   hashes = {
+    "B_T33" = "sha256-y4GXizwRAnsldiEJJKoDFnP3ZLtfV53bjiqmXB70rDU=";
+    "B_T33_offline" = "sha256-7ME8AUESd2iRthglza+Aqgpm8YWT8YF7fnDypClMZSg=";
     "B_T32" = "sha256-4w/QoH348XrPltmCSknV3I6s27ZtwloL3UHeJCVbdPk=";
     "B_T32_offline" = "sha256-BHKf6H4LwRb2XzKclYsJefzSYoGb5V9dL4RF5e8ToQs=";
     "B_T31" = "sha256-yaMPaKC1ZndgiYKqJYko19wXo8L3vo+OchrjTWLPCgU=";
