@@ -8,12 +8,15 @@ fi
 V=$1;
 Vo=$V"_offline";
 
+URL="https://downloads.septabee.com/";
+RES="SEPTABEE_DOWNLOADS/septabee_linux_";
+
 NORMAL=$(nix-prefetch-url \
-  "https://downloads.septabee.com/SEPTABEE_DOWNLOADS/septabee_linux_$V.7z" \
+  "$URL$RES$V.7z" \
   --type sha256 2> /dev/null | xargs nix-hash --type sha256 --to-base64)
 
 OFFLINE=$(nix-prefetch-url \
-  "https://downloads.septabee.com/SEPTABEE_DOWNLOADS/septabee_linux_$Vo.7z" \
+  "$URL$RES$Vo.7z" \
   --type sha256 2> /dev/null | xargs nix-hash --type sha256 --to-base64)
 
 # echo $NORMAL
