@@ -215,7 +215,7 @@
               owner = "root";
               group = "root";
               permissions = "u-rwx,g=rx,o=rx";
-              capabilities = "cap_sys_nice+ep";
+              capabilities = "cap_sys_nice,cap_sys_resource+ep";
               source = "${cfg.package}/bin/septabee";
             };
           };
